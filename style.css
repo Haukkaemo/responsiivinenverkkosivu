@@ -1,7 +1,10 @@
-/* Bootstrap hoitaa perusmuotoilun, tässä vain pieni lisäys */
+body {
+  line-height: 1.6;
+}
 
-h1,
-h2,
-h3 {
-  color: #1f3a5f;
+main.container.my-4 {
+  max-width: 960px;
+  min-height: 70vh;
+  padding-top: 1rem;
+  padding-bottom: 3rem;
 }
